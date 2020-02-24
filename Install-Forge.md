@@ -1,4 +1,4 @@
-Go here
+Go to
 https://files.minecraftforge.net/
 
 Under "Download Recommended 1.15.2 - 31.1.0" on the right side click Installer
