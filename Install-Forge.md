@@ -22,4 +22,5 @@ On the server select screen, you should see either a red X or a green check unde
 ![](https://i.imgur.com/A9TBQ6q.png)
 
 Red X: You need additional mods
+
 Green check: You have all the required mods and are ready to play
