@@ -13,6 +13,7 @@ Go up a level to the .minecraft folder, right click in this folder and select SV
 ![](https://i.imgur.com/7vKGHFx.png)
 
 URL of repository: https://github.com/Matazat/gostupid.git/trunk
+
 Checkout directory: remove the "/gostupid" from the end, the last part should be /.minecraft
 
 ![](https://i.imgur.com/ickGZRp.png)
@@ -21,11 +22,9 @@ If a window asks to Check Out or Cancel, click Check Out
 
 A window should pop up showing that you downloaded a bunch of .jar files, click OK
 
-Go up to the .minecraft folder level and do an SVN Checkout on the "config" folder as well
+There should be a green checkmark on the mods folder, the config folder may be red or green
 
-URL of repository: https://github.com/Matazat/gostupid/trunk/config
-
-![](https://i.imgur.com/FjBEzrb.png)
+![](https://i.imgur.com/yBRMlhE.png)
 
 You're done! You should be able to see a green checkmark on the Minecraft server, which means you're good to go.
 
