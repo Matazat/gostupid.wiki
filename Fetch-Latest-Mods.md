@@ -1,0 +1,16 @@
+From the Minecraft main menu click the Mods button and then the Open Mods Folder button in the bottom left, it should open your C:\Users\\\___\AppData\Roaming\\\.minecraft\mods folder
+
+![](https://i.imgur.com/GV78NYH.png)
+
+Right click in this folder and select SVN Checkout
+![](https://i.imgur.com/34srzJi.png)
+
+URL of repository: https://github.com/Matazat/gostupid.git/trunk
+Checkout directory: remove the "/gostupid.git" from the end
+
+![](https://i.imgur.com/LKuqplA.png)
+
+A window should pop up showing that you downloaded a bunch of .jar files, click OK
+
+You should now be able to see a green checkmark on the Minecraft server, which means you're good to go.
+
