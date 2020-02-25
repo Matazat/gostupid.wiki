@@ -14,7 +14,7 @@ Go up a level to the .minecraft folder, right click in this folder and select SV
 
 URL of repository: https://github.com/Matazat/gostupid.git/trunk
 
-Checkout directory: remove the "/gostupid" from the end, the last part should be /.minecraft
+Checkout directory: remove the "\gostupid" from the end, the last part should be \.minecraft
 
 ![](https://i.imgur.com/ickGZRp.png)
 
