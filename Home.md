@@ -17,3 +17,5 @@ As initial setup you will need to:
 After initial setup is done and whenever you have a red X on the server in the server browser, you will need to
 
 [[Fetch Latest Mods|Fetch Latest Mods]]
+
+Finally, look at [hm.txt](https://github.com/Matazat/gostupid/blob/master/hm.txt)
