@@ -3,7 +3,7 @@ From the Minecraft main menu click the Mods button and then the Open Mods Folder
 ![](https://i.imgur.com/GV78NYH.png)
 
 Right click in this folder and select SVN Update
-![](blob:https://imgur.com/f0d99750-328f-4594-bbec-1943d7163c49)
+![](https://i.imgur.com/IA1oJ2z.png)
 
 A confirmation window should pop up, hit OK
 
