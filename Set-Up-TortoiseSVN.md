@@ -21,5 +21,11 @@ Checkout directory: remove the "/gostupid.git" from the end
 
 A window should pop up showing that you downloaded a bunch of .jar files, click OK
 
+Go up to the .minecraft folder level and do an SVN Checkout on the "config" folder as well
+
+URL of repository: https://github.com/Matazat/gostupid/trunk/config
+
+![](https://i.imgur.com/FjBEzrb.png)
+
 You're done! You should be able to see a green checkmark on the Minecraft server, which means you're good to go.
 
