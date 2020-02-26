@@ -6,7 +6,7 @@
 
 .
 
-Have mod suggestions? They need to be **Forge** mods for Minecraft version 1.15.2!
+Have mod suggestions? They need to be **Forge** mods for Minecraft version **1.15.2**.
 
 .
 
