@@ -6,7 +6,7 @@ Go up a level to the **.minecraft** folder, right click in this folder and selec
 
 A confirmation window should pop up, hit OK.
 
-The server should now have a green checkmark in the server browser.
+The server should now have a green checkmark in the server browser. You need to fully restart Minecraft if it was already running.
 
 ***
 
