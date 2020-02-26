@@ -1,9 +1,6 @@
 ![](https://i.imgur.com/JDzQtlr.jpg)
 
-Server address:
-gostupid.shockbyte.pro
-
-(If that doesn't work, use 54.39.92.11:25602)
+Server address: gostupid.shockbyte.pro  (or 54.39.92.11:25602)
 
 You need to have Forge installed with the latest copy of the server mods to connect.
 
