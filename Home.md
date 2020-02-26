@@ -1,5 +1,7 @@
 Server address: gostupid.shockbyte.pro  (or 54.39.92.11:25602)
 
+Server is running Minecraft 1.15.2 with Forge 31.1.0.
+
 Not sure what's going on here? Take a look at [[The Vision|The Vision]] and the [[Mod Listing|Mod Listing]], then continue to the setup pages below.
 
 ***
