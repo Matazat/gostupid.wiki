@@ -79,8 +79,8 @@ Full details are below. Scroll at your own peril!
 
 * [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) - More detailed food/hunger info on UI
 * [FallingTree](https://www.curseforge.com/minecraft/mc-mods/falling-tree) - The entire server revolves around this (crouch to make it work)
-* [GraveStone](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) - Places a gravestone at your death location, break it to get your items back. Check your inventory for a piece of paper when you respawn!
-* [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) - Adds Guard job for Villagers
+* [GraveStone](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) - Places a gravestone at your death location, break it to get your items back. Check your inventory for a note when you respawn!
+* [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) - Adds Guard job for Villagers by right-clicking with a sword equipped (consumes the sword)
 * [Large Ore Deposits](https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits) - Small chance of giant ore veins
 * [Mine and Slash Auto Compatibility](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-auto-compatibility) - Integrates other content mods with Mine and Slash mechanics
 * [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) - In-game seasons that affect crop fertility, check the mod documentation before you start farming
