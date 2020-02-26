@@ -1,5 +1,3 @@
-![](https://i.imgur.com/JDzQtlr.jpg)
-
 Server address: gostupid.shockbyte.pro  (or 54.39.92.11:25602)
 
 You need to have Forge installed with the latest copy of the server mods to connect.
@@ -17,3 +15,5 @@ After initial setup is done and whenever you have a red X on the server in the s
 [[Fetch Latest Mods|Fetch Latest Mods]]
 
 Finally, look at [hm.txt](https://github.com/Matazat/gostupid/blob/master/hm.txt)
+
+![](https://i.imgur.com/JDzQtlr.jpg)
