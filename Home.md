@@ -1,6 +1,6 @@
 Server address: gostupid.shockbyte.pro  (or 54.39.92.11:25602)
 
-Not sure what's going on here? Take a look at the [[Mod Listing|Mod Listing]] and [[The Vision|The Vision]], then continue to the setup pages below.
+Not sure what's going on here? Take a look at [[The Vision|The Vision]] and the [[Mod Listing|Mod Listing]] (spoilers), then continue to the setup pages below.
 
 ***
 
