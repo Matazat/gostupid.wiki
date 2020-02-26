@@ -1,4 +1,4 @@
-The gameplay on this server is largely centered around Mine and Slash, with less emphasis on building.
+The gameplay on this server is largely centered around the Diablo-like Mine and Slash mod, with less emphasis on building.
 
 The spawn town is mostly a tool to support the RPG gameplay. Currently it's just a safe zone, but I am planning on expanding the town and adding shops and other utilities. As such, I ask that you not make modifications to it or the immediate surrounding area.
 
