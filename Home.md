@@ -18,6 +18,4 @@ After initial setup is done and whenever you have a red X on the server in the s
 
 [[Fetch Latest Mods|Fetch Latest Mods]]
 
-Finally, look at [hm.txt](https://github.com/Matazat/gostupid/blob/master/hm.txt)
-
 ![](https://i.imgur.com/JDzQtlr.jpg)
