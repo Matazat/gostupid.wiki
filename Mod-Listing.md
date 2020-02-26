@@ -75,7 +75,7 @@
 ### Gameplay/QOL
 
 * [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) - More detailed food/hunger info on UI
-* [FallingTree](https://www.curseforge.com/minecraft/mc-mods/falling-tree) - The entire server revolves around this
+* [FallingTree](https://www.curseforge.com/minecraft/mc-mods/falling-tree) - The entire server revolves around this (crouch to make it work)
 * [GraveStone](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) - Places a gravestone at your death location, break it to get your items back. Check your inventory for a piece of paper when you respawn!
 * [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) - Adds Guard job for Villagers
 * [Large Ore Deposits](https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits) - Small chance of giant ore veins
