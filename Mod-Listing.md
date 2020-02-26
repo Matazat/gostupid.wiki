@@ -1,7 +1,7 @@
 
-### Consider that it might be fun to just discover this content as you play. Scroll at your own peril!
+### Consider that it might be fun to just discover this content as you play. Come back after you play for a bit!
 
-The tl;dr is that the game now revolves around a Diablo-like loot system, with gear stats, monster levels, etc. Monsters are more dangerous the further from town you go, and there are more points of interest and treasure to be found out in the world. There are also a number of vanilla-style expansions (like more crop varieties). After playing for a bit you should come back and read the descriptions below.
+The tl;dr is that the game now revolves around a Diablo-like loot system, with gear stats, monster levels, etc. Monsters are more dangerous the further from town you go, and there are more points of interest and treasure to be found out in the world. There are also a number of vanilla-style expansions (like more crop varieties). 
 
 .
 
