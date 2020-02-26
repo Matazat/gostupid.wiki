@@ -4,7 +4,7 @@ Not sure what's going on here? Take a look at [[The Vision|The Vision]] and the 
 
 ***
 
-You need to have Forge installed with the latest copy of the server mods to connect.
+You need to have Forge installed with the latest copy of the server mods as well as being on the server whitelist to connect.
 
 As initial setup you will need to:
 
