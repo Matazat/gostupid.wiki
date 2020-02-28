@@ -66,7 +66,6 @@ Full details are below. Scroll at your own peril!
 ### Content
 
 * [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) - Extensive magic/enchanting system
-* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Expanded fishing
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items) - Adds more Mine and Slash items
 * [Behgameon RPG Additions](https://www.curseforge.com/minecraft/mc-mods/behgameon) - Adds more Mine and Slash items
 * [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) - Adds more mundane animals
@@ -110,10 +109,18 @@ Full details are below. Scroll at your own peril!
 * [Placebo](https://www.curseforge.com/minecraft/mc-mods/placebo)
 
 ***
+### Mod Graveyard
 
+These mods were working but people just weren't using them. Let me know if you want them reinstalled.
+
+* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Expanded fishing
+
+***
 ### Blacklisted Mods
 
-* [The Betweenlands](https://www.curseforge.com/minecraft/mc-mods/angry-pixel-the-betweenlands-mod) - Looks really cool, but the server goes into a crash loop when it's loaded. Will try again at a later date.
+These mods would be good additions to the server, but they don't work. I will periodically try to add these again.
+
+* [The Betweenlands](https://www.curseforge.com/minecraft/mc-mods/angry-pixel-the-betweenlands-mod)
 
 ***
 
