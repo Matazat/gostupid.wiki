@@ -1,4 +1,4 @@
-Navigate to %appdata%\.minecraft, right click in this folder and select SVN Update.
+Navigate to %appdata%\\\.minecraft, right click in this folder and select SVN Update.
 
 ![](https://i.imgur.com/xowScr5.png)
 
