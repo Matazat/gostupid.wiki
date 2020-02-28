@@ -1,6 +1,4 @@
-From the Minecraft main menu click the Mods button and then the Open Mods Folder button in the bottom left, it should open your **C:\Users\\\___\AppData\Roaming\\\.minecraft\mods** folder.
-
-Go up a level to the **.minecraft** folder, right click in this folder and select SVN Update.
+Navigate to %appdata%\.minecraft, right click in this folder and select SVN Update.
 
 ![](https://i.imgur.com/xowScr5.png)
 
