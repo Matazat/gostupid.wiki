@@ -26,6 +26,6 @@ There should be a green checkmark on the mods folder, the config folder may be r
 
 ![](https://i.imgur.com/yBRMlhE.png)
 
-You're done! You should be able to see a green checkmark on the Minecraft server, which means you're good to go.
+You should now be able to connect to the server.
 
 After doing this set up once, you just need to [[Fetch Latest Mods|Fetch Latest Mods]] whenever new mods are uploaded.
