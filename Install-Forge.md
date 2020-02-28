@@ -18,9 +18,4 @@ Click Play (it will take longer than usual to launch)
 
 Once Minecraft launches you should see "Forge 31.1.0" in the bottom left of the menu screen
 
-On the server select screen, you should see either a red X or a green check under the server player count, mouse over it for a more detailed status
-![](https://i.imgur.com/A9TBQ6q.png)
-
-Green check: You have all the required mods and are ready to play
-
-Red X: You need additional mods, continue to [[Set Up TortoiseSVN|Set Up TortoiseSVN]]
+Continue to [[Set Up TortoiseSVN|Set Up TortoiseSVN]]
