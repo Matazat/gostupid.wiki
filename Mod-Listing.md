@@ -67,11 +67,15 @@ Full details are below. Scroll at your own peril!
 
 * [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) - Extensive magic/enchanting system
 * [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Expanded fishing
+* [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items) - Adds more Mine and Slash items
+* [Behgameon RPG Additions](https://www.curseforge.com/minecraft/mc-mods/behgameon) - Adds more Mine and Slash items
+* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) - Adds more mundane animals
 * [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) - New biomes
 * [dotHack Weapons](https://www.curseforge.com/minecraft/mc-mods/dothack-hack-weapons) - Anime swords
 * [Dungeon Crawl](https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl) - Randomly generated dungeons in the overworld
 * [Lycanites Mobs](https://www.curseforge.com/minecraft/mc-mods/lycanites-mobs) - New mobs (Access the menu with **G**)
 * [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded) - Complete Diablo-style combat/gear overhaul, talents, etc (Access the menu with **H**)
+* [Ores Above Diamond](https://www.curseforge.com/minecraft/mc-mods/ores-above-diamonds) - Adds two ultra-rare ores that are more powerful than diamonds (must be mined with a diamond pickax!)
 * [Simple Farming](https://www.curseforge.com/minecraft/mc-mods/simple-farming) - Adds a handful of new crops, bushes, and fruit trees
 * [Valhesia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) - More randomly generated structures in the overworld
 
@@ -83,11 +87,21 @@ Full details are below. Scroll at your own peril!
 * [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) - Adds Guard job for Villagers by right-clicking with a sword equipped (consumes the sword)
 * [Large Ore Deposits](https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits) - Small chance of giant ore veins
 * [Mine and Slash Auto Compatibility](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-auto-compatibility) - Integrates other content mods with Mine and Slash mechanics
+* [Pick Up Notifier](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier) - Displays a feed of items as you pick them up
 * [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) - In-game seasons that affect crop fertility, check the mod documentation before you start farming
 * [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass) - Grass won't block weapon swings
 * [Torchmaster](https://www.curseforge.com/minecraft/mc-mods/torchmaster) - Tool to block monster spawns in certain areas, such as the spawn town
 * [TrampleStopper](https://www.curseforge.com/minecraft/mc-mods/trample-stopper) - Disables the farmland trample mechanic, because it's annoying
+* [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) - Fast travel between Waystones, or craft consumables to return to one from anywhere
+* [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) - Adds a minimap
+* [Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) - Adds a full world map, accessible with **M**, which makes the vanilla maps obsolete
 
+### Server
+
+* [AI Improvements](https://www.curseforge.com/minecraft/mc-mods/ai-improvements) - Improves server performance
+* [Performant](https://www.curseforge.com/minecraft/mc-mods/performant) - Improves server perfomance
+* [Server Tab Info](https://www.curseforge.com/minecraft/mc-mods/server-tab-info) - Displays server tickrate and ping on the Tab menu
+* [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) - World tools
 
 ### Libraries
 
