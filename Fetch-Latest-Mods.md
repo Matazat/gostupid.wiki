@@ -10,6 +10,8 @@ The server should now have a green checkmark in the server browser. You need to 
 
 ### Troubleshooting
 
+If any mod asks you to update when you launch Minecraft, click No or Always Ignore or whatever.
+
 If you get an error about conflicts while running the update, click OK and look at the **mods** and **config** folders. Delete anything with the yellow symbol and then run SVN Update again.
 
 After you've connected to the server once you'll probably have files under **config** with red symbols. Those are client-side files that were generated on your PC that the server doesn't have, and you don't need to worry about them.
