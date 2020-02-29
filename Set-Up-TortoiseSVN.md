@@ -1,3 +1,7 @@
+### You're free to use whatever SVN client you'd like, but I recommend TortoiseSVN if you're not sure what you're doing.
+
+***
+
 Go download and install TortoiseSVN
 
 https://tortoisesvn.net/downloads.html
